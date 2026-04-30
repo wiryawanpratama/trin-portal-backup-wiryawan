@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trin Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body { background-color: #f8faff; font-family: sans-serif; }
+        .card { transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+    </style>
+</head>
+
+<body class="flex flex-col items-center justify-center min-h-screen p-6">
+
+    <h1 class="text-6xl font-bold text-blue-600 mb-4">Trin Portal</h1>
+
+    <p class="text-gray-600 text-xl text-center max-w-2xl mb-12">
+        Dashboard layanan server TRIN.<br>
+        Akses semua aplikasi dalam satu portal terpadu.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl">
+
+        <!-- 1. MONITOR -->
+        <a href="http://172.16.67.64:3001" target="_blank"
+           class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+            <h2 class="text-2xl font-bold text-blue-600 mb-2">Monitor</h2>
+            <p class="text-gray-500 text-sm">Cek uptime server</p>
+        </a>
+
+        <!-- 2. WORDPRESS -->
+        <a href="http://172.16.67.64:8082" target="_blank"
+           class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+            <h2 class="text-2xl font-bold text-green-600 mb-2">WordPress</h2>
+            <p class="text-gray-500 text-sm">Website utama</p>
+        </a>
+
+        <!-- 3. FILES -->
+        <a href="http://172.16.67.64:8080" target="_blank"
+           class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+            <h2 class="text-2xl font-bold text-purple-600 mb-2">Files</h2>
+            <p class="text-gray-500 text-sm">Manajemen file server</p>
+        </a>
+
+        <!-- 4. ADMINER -->
+        <a href="http://172.16.67.64:8083" target="_blank"
+           class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+            <h2 class="text-2xl font-bold text-red-500 mb-2">Database</h2>
+            <p class="text-gray-500 text-sm">Kelola database</p>
+        </a>
+
+        <!-- 5. WHOAMI -->
+        <a href="http://172.16.67.64:8084" target="_blank"
+           class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+            <h2 class="text-2xl font-bold text-yellow-500 mb-2">Whoami</h2>
+            <p class="text-gray-500 text-sm">Info server</p>
+        </a>
+
+        <!-- 6. DOZZLE -->
+        <a href="http://172.16.67.64:8085" target="_blank"
+           class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+            <h2 class="text-2xl font-bold text-indigo-500 mb-2">Logs</h2>
+            <p class="text-gray-500 text-sm">Monitoring container</p>
+        </a>
+
+    </div>
+
+</body>
+</html>
